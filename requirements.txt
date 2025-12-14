@@ -1,0 +1,9 @@
+numpy
+gym
+torch
+matplotlib
+gymnasium
+pandas
+argparse
+torchvision 
+torchaudio
